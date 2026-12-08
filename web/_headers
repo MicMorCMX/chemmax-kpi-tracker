@@ -1,0 +1,10 @@
+# Cloudflare: always check for a fresh app shell so updates reach phones straight away.
+/sw.js
+  Cache-Control: no-cache
+/
+  Cache-Control: no-cache
+/manage
+  Cache-Control: no-cache
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin

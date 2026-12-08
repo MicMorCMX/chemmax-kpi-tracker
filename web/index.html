@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ChemMax KPI Tracker</title>
+<meta name="theme-color" content="#cc2711">
+<meta name="application-name" content="ChemMax KPI Tracker">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ChemMax KPIs">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="band" aria-hidden="true"></div>
+<div class="wrap">
+  <header class="top">
+    <picture class="brand"><source srcset="icons/cm-logo-dark.png" media="(prefers-color-scheme: dark)"><img src="icons/cm-logo.png" alt="ChemMax" width="537" height="120"></picture>
+    <span class="product">KPI Tracker</span>
+    <div class="spacer"></div>
+    <button class="btn ghost sm" id="switchBtn" hidden>Switch user</button>
+  </header>
+  <div class="pagehead">
+    <h1 id="title">Welcome</h1>
+    <div class="sub" id="subtitle">End-of-shift check-in</div>
+  </div>
+  <main id="app" class="stack"></main>
+  <footer class="powered">Powered by <picture><source srcset="icons/pn-logo-dark.svg" media="(prefers-color-scheme: dark)"><img src="icons/pn-logo.svg" alt="Pharmacy Next" width="148" height="37"></picture></footer>
+</div>
+<script src="vendor/supabase.js"></script>
+<script src="common.js"></script>
+<script src="staff.js"></script>
+</body>
+</html>

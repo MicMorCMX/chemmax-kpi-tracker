@@ -1,0 +1,16 @@
+// ChemMax KPI Tracker — Cloudflare Workers (static assets only, no server code).
+// Every push to the main branch redeploys via Workers Builds (Git integration).
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "chemmax-kpi-tracker",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./web",
+    "not_found_handling": "404-page"
+  },
+  // Serves the app at kpi.cmxmembers.com.au. Needs the cmxmembers.com.au zone to be on Cloudflare
+  // (nameservers pointed at Cloudflare). Cloudflare creates the DNS record and certificate itself.
+  "routes": [
+    { "pattern": "kpi.cmxmembers.com.au", "custom_domain": true }
+  ]
+}
